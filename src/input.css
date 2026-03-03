@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@utility filterBtn {
+  @apply rounded-full py-2 px-6 bg-teal-900 text-white font-bold flex hover:scale-105 cursor-pointer
+}
+
+@utility user-cards{
+    @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 py-8 px-4 gap-6
+}
+
+@utility card{
+    @apply  bg-emerald-400 rounded-2xl overflow-hidden flex flex-col gap-4 shadow-xl hover:shadow-2xl hover:scale-105 cursor-pointer
+}

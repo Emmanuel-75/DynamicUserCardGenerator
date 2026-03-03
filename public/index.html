@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Js Search Bar</title>
+  </head>
+  <body class="bg-gradient-to-r from-emerald-200 to-teal-300 text-teal-950">
+    <h1 class="text-center pt-10 font-bold text-4xl sm:text-6xl">Dynamic User Card generator</h1>
+    <div class="search-wrapper mt-6 text-center">
+        <input type="search" id="search" data-search placeholder="Search by name or job title" class="py-3 px-6 bg-white w-[90%] rounded-full">
+    </div>
+    <h2 class="text-center font-bold p-8 text-2xl hidden sm:block">select the below buttons to filter by department</h2>
+    <div class="button-div justify-center p-6 hidden sm:flex gap-3 flex-wrap ">
+      <button class="filterBtn" id="Eng">
+        <span class="btnText">Engineering</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 w-6 h-6 cursor-pointer ml-2 hidden cancel"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+      <button class="filterBtn" id="Sup">
+        <span class="btnText">Support</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 w-6 h-6 cursor-pointer ml-2 hidden cancel"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+      <button class="filterBtn" id="legal">
+        <span class="btnText">Legal</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 w-6 h-6 cursor-pointer ml-2 hidden cancel"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+      <button class="filterBtn" id="HR">
+        <span class="btnText">Human Resources</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 w-6 h-6 cursor-pointer ml-2 hidden cancel"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+      <button class="filterBtn" id="Pm">
+        <span class="btnText">Product Management</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 w-6 h-6 cursor-pointer ml-2 hidden cancel"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+      <button class="filterBtn" id="Mar">
+        <span class="btnText">Marketing</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 w-6 h-6 cursor-pointer ml-2 hidden cancel"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6 18L18 6M6 6l12 12"
+          />
+        </svg>
+      </button>
+    </div>
+    <section class="user-cards"></section>
+    <template data-user-template>
+      <div
+        class="card"
+      >
+        <img
+          src=""
+          alt=""
+          class="avatar w-full h-60 object-cover"
+          data-avatar=""
+        />
+        <p class="name font-bold text-3xl px-4 tracking-wide" data-name>
+          My name
+        </p>
+        <div class="title text-xl mb-8 px-4" data-title>email@gmail.com</div>
+      </div>
+    </template>
+    <script src="script.js"></script>
+  </body>
+</html>
